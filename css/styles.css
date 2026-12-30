@@ -79,10 +79,22 @@ img {
 }
 
 .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
     font-size: 1.25rem;
     font-weight: 700;
 
     color: var(--dark-brown);
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+
+    object-fit: contain;
+    border-radius: 8px;
 }
 
 .nav-links {
@@ -509,7 +521,7 @@ img {
 ========================= */
 
 .site-footer {
-    padding: 28px 0;
+    padding: 40px 0;
 
     background-color: var(--dark-brown);
 
@@ -517,9 +529,22 @@ img {
 }
 
 .footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 16px;
+
     text-align: center;
 
     font-size: 0.9rem;
+}
+
+.footer-logo {
+    width: 180px;
+    height: auto;
+
+    border-radius: 8px;
 }
 
 
